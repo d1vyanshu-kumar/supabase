@@ -1,0 +1,21 @@
+---
+title: Infrastructure as code
+description: Learn how to manage Supabase projects, settings, and branches as code, and compare the Terraform provider with the Supabase CLI config commands for the job.
+---
+
+Managing your Supabase infrastructure as code keeps project settings in version control, so changes get reviewed before they apply. Knowing the two tools Supabase offers tells you which one fits your workflow.
+
+## Overview
+
+With infrastructure as code (IaC), you describe your infrastructure in files that you keep in Git, and a tool applies them. You don't change settings by hand in the dashboard. Supabase supports two approaches:
+
+| Tool                                                                 | What it manages                                                                                   | Use it when                                                                                |
+| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [Terraform provider](/docs/guides/iac/terraform)                     | Projects, branches, project settings, API keys, Edge Functions, and third-party Auth integrations | You already use Terraform for your other infrastructure, or you create projects from code. |
+| [Supabase CLI config](/docs/guides/local-development/config-as-code) | Settings of a linked project, such as Auth, Storage, and the Data API                             | You want project settings to live next to your migrations and functions in the same repo.  |
+
+## Related resources
+
+- [Terraform provider](/docs/guides/iac/terraform): what the provider does and where to find its documentation.
+- [Managing remote config as code](/docs/guides/local-development/config-as-code): sync project settings with the CLI.
+- [Branching](/docs/guides/deployment/branching): create preview environments that your IaC tool can manage.

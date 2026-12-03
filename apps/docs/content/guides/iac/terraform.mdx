@@ -1,0 +1,25 @@
+---
+title: Terraform provider
+description: Use the Supabase Terraform provider to manage projects, branches, and settings as Terraform resources, and find its full docs in the Terraform Registry.
+---
+
+Use the Supabase Terraform provider to define your projects, branches, and settings in code that you review and apply like the rest of your infrastructure. The provider is in beta.
+
+## Overview
+
+The Supabase provider lets Terraform manage resources on the Supabase platform. With it, you can:
+
+- Keep your project settings in Git, so changes go through review.
+- Provision projects and branches automatically in a CI/CD pipeline.
+
+The [Terraform Registry](https://registry.terraform.io/providers/supabase/supabase/latest/docs) hosts the provider's documentation, including every resource and data source.
+
+## When to use the provider
+
+Use the provider when Terraform already manages your other infrastructure, or when you want to create projects and branches from code. If you only need to keep the settings of one project in sync with your repo, the Supabase CLI can do that without Terraform. For a comparison, see [Infrastructure as code](/docs/guides/iac).
+
+## Related resources
+
+- [Provider documentation](https://registry.terraform.io/providers/supabase/supabase/latest/docs): every resource and data source, in the Terraform Registry.
+- [Step-by-step tutorial](https://github.com/supabase/terraform-provider-supabase/blob/main/docs/tutorial.md): create a project as a Terraform resource.
+- [Managing remote config as code](/docs/guides/local-development/config-as-code): the CLI alternative for project settings.
