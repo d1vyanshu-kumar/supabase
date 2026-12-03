@@ -75,7 +75,6 @@ const ALLOWLIST = [
   'Platform > Platform Configuration',
   'Self-Hosting',
   'Self-Hosting > How-to Guides',
-  'Start with Supabase',
   'Start with Supabase > Framework Quickstarts',
   'Start with Supabase > Web app demos',
   'Storage > File Buckets',

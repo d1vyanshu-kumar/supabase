@@ -371,7 +371,6 @@ export const gettingstarted: NavMenuConstant = {
     { name: 'The Supabase way to build', url: '/guides/getting-started/the-supabase-way-to-build' },
     { name: 'API Keys', url: '/guides/getting-started/api-keys' },
     { name: 'Local Development', url: '/guides/local-development/cli/getting-started' },
-    { name: 'Infrastructure-as-Code', url: '/guides/iac' },
     { name: 'Architecture', url: '/guides/getting-started/architecture' },
     {
       name: 'Migrating to new API keys',
