@@ -3293,7 +3293,13 @@ export const iac: NavMenuConstant = {
     { name: 'Overview', url: '/guides/iac' },
     {
       name: 'Terraform',
-      items: [{ name: 'Terraform provider', url: '/guides/iac/terraform' }],
+      items: [
+        { name: 'Terraform Overview', url: '/guides/iac/terraform' },
+        {
+          name: 'Reference docs',
+          url: 'https://registry.terraform.io/providers/supabase/supabase/latest/docs',
+        },
+      ],
     },
   ],
 }
